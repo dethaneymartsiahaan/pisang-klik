@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Pisang Klik — Pisang crispy renyah premium dengan topping kekinian: Chocolate, Strawberry &amp; Matcha. Pesan mudah via WhatsApp!" />
+  <meta name="theme-color" content="#ECE7DD" />
+  <title>Pisang Klik — Pisang Crispy Premium Indralaya</title>
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & DM Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Google Model Viewer for Interactive 3D Experience -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ================================================================
+     SECTION A — HEADER & NAVBAR
+     ================================================================ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__inner">
+
+      <!-- Logo Brand Pisang Klik -->
+      <a href="#beranda" class="navbar__logo" aria-label="Pisang Klik — Halaman Utama">
+        <div class="navbar__logo-badge">
+          <img src="assets/logo.png" alt="Logo Pisang Klik" class="navbar__logo-img"
+            onerror="this.style.display='none'" />
+        </div>
+        <div class="navbar__logo-text-group">
+          <span class="navbar__logo-text">Pisang Klik</span>
+          <span class="navbar__logo-sub">Pisang Crispy &middot; Indralaya</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links (Persis 6 Tautan) -->
+      <nav class="navbar__nav" role="navigation" aria-label="Navigasi Utama">
+        <ul role="list">
+          <li><a href="#beranda" class="active">Beranda</a></li>
+          <li><a href="#tentang">Tentang Kami</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#studio">Studio</a></li>
+          <li><a href="#viewer-3d">3D</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions (CTA & Cart Icon Only) -->
+      <div class="navbar__actions">
+        <a href="#studio" class="btn-nav-order" aria-label="Pesan Sekarang">
+          <span>Pesan Sekarang</span>
+        </a>
+
+        <button class="btn-cart" id="navbar-cart-btn" onclick="window.scrollToSection('#checkout')"
+          aria-label="Buka keranjang belanja">
+          <i class="bi bi-bag" aria-hidden="true"></i>
+          <span id="cart-badge" aria-live="polite">0</span>
+        </button>
+
+        <!-- Hamburger Button (Mobile) -->
+        <button class="navbar__hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div class="navbar__mobile" id="mobile-menu" role="menu">
+      <a href="#beranda" role="menuitem">Beranda</a>
+      <a href="#tentang" role="menuitem">Tentang Kami</a>
+      <a href="#menu" role="menuitem">Menu Produk</a>
+      <a href="#studio" role="menuitem">Studio Racik</a>
+      <a href="#viewer-3d" role="menuitem">3D Product Viewer</a>
+      <a href="#faq" role="menuitem">FAQ</a>
+      <a href="#checkout" role="menuitem">Keranjang &amp; Checkout</a>
+    </div>
+  </header>
+
+
+  <!-- ================================================================
+     SECTION B — HERO SECTION
+     ================================================================ -->
+  <section class="hero" id="beranda" aria-labelledby="hero-title">
+    <div class="hero__bg-blob" aria-hidden="true"></div>
+    <div class="hero__bg-blob-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero__inner">
+
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">
+            Crispy Outside,<br />
+            <span class="hero__accent">Melty Inside.</span>
+          </h1>
+
+          <p class="hero__desc">
+            Pisang crispy renyah berbalut topping pilihan <strong>Chocolate</strong>, <strong>Strawberry</strong>, dan
+            <strong>Matcha</strong> yang lumer di setiap gigitan.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#studio" class="btn-yellow">
+              <i class="bi bi-stars" aria-hidden="true"></i>
+              <span>Racik Produk Sendiri</span>
+            </a>
+            <a href="#menu" class="btn-primary">
+              <span>Lihat Menu Lengkap</span>
+              <i class="bi bi-arrow-right-circle-fill" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <p class="hero__meta-info">
+            Mulai <span class="hero__price-highlight">Rp 5.000</span> &middot; Gratis antar Indralaya*
+          </p>
+
+          <!-- 3 Pilar Keunggulan -->
+          <div class="hero__pillars" aria-label="Keunggulan Pisang Klik">
+            <div class="hero__pillar-card">
+              <div class="hero__pillar-header">
+                <span class="hero__pillar-icon"><i class="bi bi-fire" aria-hidden="true"></i></span>
+                <h3 class="hero__pillar-title">Crispy Perfection</h3>
+              </div>
+              <p class="hero__pillar-desc">Balutan renyah keemasan dengan tekstur nikmat di setiap gigitan.</p>
+            </div>
+
+            <div class="hero__pillar-card">
+              <div class="hero__pillar-header">
+                <span class="hero__pillar-icon"><i class="bi bi-heart-fill" aria-hidden="true"></i></span>
+                <h3 class="hero__pillar-title">Made with Love</h3>
+              </div>
+              <p class="hero__pillar-desc">Setiap sajian dipersiapkan dengan perhatian untuk kualitas terbaik.</p>
+            </div>
+
+            <div class="hero__pillar-card">
+              <div class="hero__pillar-header">
+                <span class="hero__pillar-icon"><i class="bi bi-stars" aria-hidden="true"></i></span>
+                <h3 class="hero__pillar-title">Flavorful Moments</h3>
+              </div>
+              <p class="hero__pillar-desc">Temukan kombinasi pisang crispy dan topping favoritmu.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual with Clicking Mascot -->
+        <div class="hero__visual">
+          <div class="hero__img-wrap">
+            <div class="hero__circle">
+              <img src="assets/produk-cokelat.jpg" alt="Pisang Klik Chocolate — pisang crispy topping dark chocolate"
+                class="hero__product-img" id="hero-product-img"
+                onerror="this.src='assets/logo.png'; this.style.objectFit='contain'; this.style.padding='2rem';" />
+            </div>
+
+            <!-- Mascot Kliko (Miring mengarah ke gambar pisang seolah mengeklik) -->
+            <img src="assets/kliko.png" alt="Kliko maskot Pisang Klik" class="hero__kliko" aria-hidden="true"
+              onerror="this.style.display='none'" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Promo Berjalan -->
+  <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">Gratis Antar Area Indralaya</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+          <span class="marquee__item">Topping Chocolate, Strawberry, Matcha</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+          <span class="marquee__item">Crispy Outside, Melty Inside.</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+          <span class="marquee__item">Click It, Crunch It, Love It!</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">Gratis Antar Area Indralaya</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+          <span class="marquee__item">Topping Chocolate, Strawberry, Matcha</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+          <span class="marquee__item">Crispy Outside, Melty Inside.</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+          <span class="marquee__item">Click It, Crunch It, Love It!</span>
+          <span class="marquee__star" aria-hidden="true"></span>
+        </div>
+      </div>
+  </div>
+
+
+  <!-- ================================================================
+     SECTION C — ABOUT PISANG KLIK
+     ================================================================ -->
+  <section class="about" id="tentang" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about__inner">
+
+        <!-- Kolom Kiri: Maskot Kliko Melambaikan Tangan -->
+        <div class="about__visual reveal-left">
+          <div class="about__mascot-stage">
+            <div class="about__mascot-glow" aria-hidden="true"></div>
+            <img src="assets/KlikoLambaiTangan.png" alt="Kliko maskot Pisang Klik melambaikan tangan"
+              class="about__mascot-img" onerror="this.src='assets/kliko.png';" />
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Hierarki Teks Rapi & Ringan -->
+        <div class="about__content reveal-right">
+          <p class="about__tag">Tentang Pisang Klik</p>
+
+          <h2 class="about__title" id="about-title">
+            <span class="about__title-grad">Click It, Crunch It, Love It!</span>
+          </h2>
+
+          <p class="about__text">
+            Pisang Klik berawal dari keinginan sederhana: membuat camilan pisang crispy yang benar-benar enak, dibuat
+            segar saat dipesan, dan mudah dinikmati di Indralaya. Tersedia dalam tiga rasa favorit: Chocolate,
+            Strawberry, dan Matcha.
+          </p>
+
+          <p class="about__text">
+            Pilih topping, racik kreasi sendiri di <strong>Studio Racik</strong>, lihat tampilan produk lewat
+            <strong>3D Viewer</strong>, lalu selesaikan pesanan lewat WhatsApp. Rapi, cepat, dan tetap personal.
+          </p>
+
+          <p class="about__text">
+            <strong>Kliko</strong> hadir sebagai teman ngemil yang siap membantu memilih racikan. Karena camilan yang
+            baik dibuat dengan bahan yang baik, dan dinikmati tanpa buru-buru.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+     SECTION D — OUR SPECIAL MENU
+     ================================================================ -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="container">
+      <div class="menu__header">
+        <h2 class="section-title" id="menu-title">Pilihan Menu</h2>
+        <p class="section-subtitle">
+          Tiga varian pisang crispy dengan topping melimpah. Pilih porsi dan langsung masukkan ke keranjang.
+        </p>
+      </div>
+
+      <!-- Product Cards Grid (Rendered dynamically by products.js) -->
+      <div id="product-grid" aria-label="Daftar produk Pisang Klik" role="list"></div>
+
+      <!-- Promotional CTA Banner -->
+      <div class="menu-cta reveal" aria-labelledby="menu-cta-title">
+        <div class="menu-cta__content">
+          <h3 class="menu-cta__title" id="menu-cta-title">Racik sendiri, sesuai selera.</h3>
+          <p class="menu-cta__desc">
+            Pilih saus dan topping favoritmu, lalu temukan kombinasi yang paling pas untukmu.
+          </p>
+        </div>
+        <a href="#studio" class="btn-yellow menu-cta__btn">
+          Buka Studio Racik
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+     SECTION E — STUDIO RACIK INTERAKTIF & UJI CICIP
+     ================================================================ -->
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <div class="container">
+      <div class="studio__header reveal">
+        <h2 class="section-title studio__title" id="studio-title">Studio Racik</h2>
+        <p class="section-subtitle">
+          Kombinasikan saus dan topping favoritmu, lalu coba profil rasanya sebelum masuk keranjang.
+        </p>
+      </div>
+
+      <div class="studio__card">
+
+        <!-- Top Bar -->
+        <div class="studio__topbar">
+          <span class="studio__topnote">Racik saus &amp; topping sesuai selera</span>
+
+          <div class="studio__top-actions">
+            <button type="button" class="studio__sound-btn" id="studio-sound-toggle" title="Toggle suara efek"
+              aria-label="Toggle suara efek racikan">
+              <i class="bi bi-volume-up-fill"></i>
+            </button>
+            <button type="button" class="studio__sound-btn" id="studio-reset-btn" title="Reset racikan"
+              aria-label="Reset racikan ke awal">
+              <i class="bi bi-arrow-counterclockwise"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Layout 2 Kolom: Kiri Stage Interaktif & Uji Cicip, Kanan Pilihan Saus & Topping -->
+        <div class="studio__layout">
+
+          <!-- KOLOM KIRI: Panggung Ilustrasi Interaktif + Tombol Cicipi + Kartu Profil Rasa -->
+          <div class="studio__left-col">
+            <div class="tasting-stage" id="tasting-stage">
+
+              <!-- Area Ilustrasi SVG Interaktif (Diperbesar & Lebih Proporsional) -->
+              <div class="tasting-canvas" id="tasting-canvas" role="button" tabindex="0"
+                aria-label="Klik pisang untuk efek goyang renyah atau klik garpu untuk mencicipi">
+
+                <svg id="pisang-svg" viewBox="25 25 320 205" class="pisang-illustration"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <!-- Gradien Piring -->
+                    <linearGradient id="plateGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#FFFFFF" />
+                      <stop offset="100%" stop-color="#F3F4F6" />
+                    </linearGradient>
+                    <linearGradient id="plateRim" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#E5E7EB" />
+                      <stop offset="50%" stop-color="#D1D5DB" />
+                      <stop offset="100%" stop-color="#E5E7EB" />
+                    </linearGradient>
+                    <!-- Gradien Pisang Nugget Crispy -->
+                    <linearGradient id="nuggetGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#FCD34D" />
+                      <stop offset="55%" stop-color="#F59E0B" />
+                      <stop offset="100%" stop-color="#D97706" />
+                    </linearGradient>
+                    <linearGradient id="nuggetGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#FBBF24" />
+                      <stop offset="100%" stop-color="#B45309" />
+                    </linearGradient>
+                    <!-- ClipPath agar saus & topping mengikuti bentuk potongan pisang -->
+                    <clipPath id="nuggetsClip">
+                      <rect x="74" y="96" width="58" height="76" rx="22" transform="rotate(-10 103 134)" />
+                      <rect x="131" y="86" width="60" height="80" rx="22" />
+                      <rect x="190" y="96" width="58" height="76" rx="22" transform="rotate(10 219 134)" />
+                      <rect x="101" y="120" width="62" height="72" rx="22" transform="rotate(-4 132 156)" />
+                      <rect x="161" y="120" width="62" height="72" rx="22" transform="rotate(4 192 156)" />
+                    </clipPath>
+                  </defs>
+
+                  <!-- Bayangan Piring -->
+                  <ellipse cx="162" cy="212" rx="124" ry="16" fill="rgba(17, 24, 39, 0.08)" />
+
+                  <!-- Grup Piring + Pisang (Bergoyang kenyal/renyah saat diklik) -->
+                  <g id="dish-bounce-group" style="transform-origin: 162px 175px; cursor: pointer;">
+                    <!-- Piring Saji -->
+                    <ellipse cx="162" cy="196" rx="118" ry="25" fill="url(#plateRim)" stroke="#374151"
+                      stroke-width="2.4" />
+                    <ellipse cx="162" cy="190" rx="114" ry="22" fill="url(#plateGrad)" stroke="#374151"
+                      stroke-width="2.4" />
+                    <ellipse cx="162" cy="190" rx="88" ry="15" fill="none" stroke="#E5E7EB" stroke-width="1.6" />
+
+                    <!-- 5 Potongan Pisang Nugget Crispy -->
+                    <g id="nuggets-base">
+                      <!-- Belakang Kiri -->
+                      <g transform="rotate(-10 103 134)">
+                        <rect x="74" y="96" width="58" height="76" rx="22" fill="url(#nuggetGrad1)" stroke="#451A03"
+                          stroke-width="2.4" />
+                        <circle cx="92" cy="118" r="2.4" fill="#B45309" opacity="0.55" />
+                        <circle cx="114" cy="132" r="2.8" fill="#FEF3C7" opacity="0.7" />
+                        <circle cx="96" cy="150" r="2.2" fill="#92400E" opacity="0.5" />
+                      </g>
+                      <!-- Belakang Tengah -->
+                      <g>
+                        <rect x="131" y="86" width="60" height="80" rx="22" fill="url(#nuggetGrad2)" stroke="#451A03"
+                          stroke-width="2.4" />
+                        <circle cx="148" cy="108" r="2.7" fill="#FEF3C7" opacity="0.75" />
+                        <circle cx="172" cy="124" r="2.4" fill="#92400E" opacity="0.55" />
+                        <circle cx="154" cy="144" r="2.6" fill="#FEF3C7" opacity="0.65" />
+                      </g>
+                      <!-- Belakang Kanan -->
+                      <g transform="rotate(10 219 134)">
+                        <rect x="190" y="96" width="58" height="76" rx="22" fill="url(#nuggetGrad1)" stroke="#451A03"
+                          stroke-width="2.4" />
+                        <circle cx="208" cy="116" r="2.6" fill="#FEF3C7" opacity="0.7" />
+                        <circle cx="226" cy="136" r="2.4" fill="#92400E" opacity="0.55" />
+                        <circle cx="206" cy="152" r="2.2" fill="#B45309" opacity="0.5" />
+                      </g>
+                      <!-- Depan Kiri -->
+                      <g transform="rotate(-4 132 156)">
+                        <rect x="101" y="120" width="62" height="72" rx="22" fill="url(#nuggetGrad1)" stroke="#451A03"
+                          stroke-width="2.5" />
+                        <circle cx="120" cy="142" r="2.7" fill="#FEF3C7" opacity="0.8" />
+                        <circle cx="144" cy="152" r="2.4" fill="#92400E" opacity="0.5" />
+                        <circle cx="124" cy="172" r="2.6" fill="#FEF3C7" opacity="0.7" />
+                      </g>
+                      <!-- Depan Kanan -->
+                      <g transform="rotate(4 192 156)">
+                        <rect x="161" y="120" width="62" height="72" rx="22" fill="url(#nuggetGrad2)" stroke="#451A03"
+                          stroke-width="2.5" />
+                        <circle cx="180" cy="140" r="2.7" fill="#FEF3C7" opacity="0.8" />
+                        <circle cx="204" cy="154" r="2.4" fill="#92400E" opacity="0.5" />
+                        <circle cx="184" cy="172" r="2.6" fill="#FEF3C7" opacity="0.7" />
+                      </g>
+                    </g>
+
+                    <!-- LAYER SAUS LUMER -->
+                    <g id="sauces-layer" clip-path="url(#nuggetsClip)">
+                      <!-- Saus Chocolate -->
+                      <g id="sauce-chocolate" class="sauce-blob" style="opacity: 1;">
+                        <path
+                          d="M68,88 L256,88 L256,134 Q240,158 224,135 Q208,168 192,137 Q176,164 160,135 Q142,166 126,137 Q110,160 94,135 Q80,152 68,130 Z"
+                          fill="#4A2010" />
+                        <path d="M94,108 Q112,116 128,108 M152,104 Q168,112 184,104 M198,110 Q214,118 228,110"
+                          stroke="#7C3F27" stroke-width="3.4" stroke-linecap="round" fill="none" />
+                      </g>
+
+                      <!-- Saus Strawberry -->
+                      <g id="sauce-strawberry" class="sauce-blob" style="opacity: 0;">
+                        <path
+                          d="M68,88 L256,88 L256,130 Q240,152 224,130 Q208,160 192,132 Q176,158 160,130 Q144,160 128,132 Q112,154 96,130 Q82,148 68,126 Z"
+                          fill="#D96B7E" />
+                        <path d="M96,106 Q112,114 128,106 M154,102 Q170,110 186,102 M200,108 Q214,116 228,108"
+                          stroke="#F3C6CD" stroke-width="3.2" stroke-linecap="round" fill="none" />
+                      </g>
+
+                      <!-- Saus Matcha -->
+                      <g id="sauce-matcha" class="sauce-blob" style="opacity: 0;">
+                        <path
+                          d="M68,88 L256,88 L256,128 Q238,150 222,128 Q206,158 190,130 Q174,154 158,128 Q142,156 126,130 Q110,150 94,128 Q80,145 68,124 Z"
+                          fill="#6E8B4A" />
+                        <path d="M92,105 Q108,113 124,105 M150,101 Q166,109 182,101 M196,107 Q210,115 224,107"
+                          stroke="#CFE0B8" stroke-width="3.2" stroke-linecap="round" fill="none" />
+                      </g>
+                    </g>
+
+                    <!-- LAYER TOPPING RENYAH -->
+                    <g id="toppings-layer" clip-path="url(#nuggetsClip)"></g>
+                  </g>
+
+                  <!-- GARPU / TUSUK SAJI INTERAKTIF DI SEBELAH KANAN -->
+                  <g id="tasting-fork" style="transform-origin: 310px 72px; cursor: pointer;">
+                    <!-- Gagang Garpu -->
+                    <rect x="304" y="38" width="11" height="76" rx="5.5" fill="#F3F4F6" stroke="#374151"
+                      stroke-width="2.4" />
+                    <!-- Leher & Kepala Garpu -->
+                    <path d="M298,114 L321,114 L318,125 L301,125 Z" fill="#D1D5DB" stroke="#374151"
+                      stroke-width="2.2" />
+                    <!-- 3 Gigi Garpu -->
+                    <line x1="302" y1="125" x2="302" y2="147" stroke="#374151" stroke-width="2.6"
+                      stroke-linecap="round" />
+                    <line x1="309.5" y1="125" x2="309.5" y2="149" stroke="#374151" stroke-width="2.6"
+                      stroke-linecap="round" />
+                    <line x1="317" y1="125" x2="317" y2="147" stroke="#374151" stroke-width="2.6"
+                      stroke-linecap="round" />
+                    <!-- Kilau kecil di sekitar garpu -->
+                    <circle cx="326" cy="150" r="2.8" fill="#F59E0B" opacity="0.85" />
+                  </g>
+                </svg>
+
+                <p class="tasting-hint">
+                  Klik pisang atau garpu untuk melihat profil rasa racikan.
+                </p>
+              </div>
+
+              <!-- Tombol Cicipi Sensasi Rasa -->
+              <button type="button" class="btn-taste-now" id="btn-taste-now">
+                <span>Cicipi Profil Rasa</span>
+              </button>
+
+              <!-- Kartu Hasil Uji Cicip (Tersembunyi dulu, baru muncul setelah dicicipi) -->
+              <!-- 1/4 Bagian Bawah: Ruang Cadangan Hasil Cicipan -->
+              <div class="tasting-result-slot">
+                <div class="tasting-card" id="tasting-card" aria-live="polite" hidden>
+                  <div class="tasting-card__meta">
+                    <span id="taste-combo-badge">Racikan Spesial</span>
+                    <span>Uji Cicip Garpu</span>
+                  </div>
+                  <h4 class="tasting-card__title" id="taste-title">Pisang Crispy Saus Chocolate</h4>
+                  <p class="tasting-card__desc" id="taste-desc">
+                    Perpaduan saus Chocolate yang lumer berpadu dengan tekstur pisang nugget keemasan renyah di luar,
+                    lembut di dalam.
+                  </p>
+
+                  <!-- 3 Bar Profil Rasa (Manis, Lumer, Renyah) -->
+                  <div class="taste-meters">
+                    <div class="taste-meter">
+                      <div class="taste-meter__head">
+                        <span>Manis</span>
+                        <strong id="meter-sweet-val">73%</strong>
+                      </div>
+                      <div class="taste-meter__track">
+                        <div class="taste-meter__fill fill--sweet" id="meter-sweet-bar" style="width: 73%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="taste-meter">
+                      <div class="taste-meter__head">
+                        <span>Lumer</span>
+                        <strong id="meter-melty-val">75%</strong>
+                      </div>
+                      <div class="taste-meter__track">
+                        <div class="taste-meter__fill fill--melty" id="meter-melty-bar" style="width: 75%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="taste-meter">
+                      <div class="taste-meter__head">
+                        <span>Renyah</span>
+                        <strong id="meter-crunch-val">67%</strong>
+                      </div>
+                      <div class="taste-meter__track">
+                        <div class="taste-meter__fill fill--crunch" id="meter-crunch-bar" style="width: 67%;"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- KOLOM KANAN: Langkah 1 (Saus), Langkah 2 (Topping), & Porsi Keranjang -->
+          <div class="studio__controls">
+
+            <!-- Langkah 1: Pilih Varian Saus (Bebas Kombinasi) -->
+            <div class="studio__step">
+              <div class="studio__step-header">
+                <span class="studio__step-badge">Langkah 1</span>
+                <h4 class="studio__step-title">Pilih Varian Saus (Bebas Kombinasi)</h4>
+              </div>
+              <div class="sauce-grid" id="sauce-grid" role="group" aria-label="Pilih kombinasi saus lumer">
+                <!-- Di-render oleh studio.js -->
+              </div>
+            </div>
+
+            <!-- Langkah 2: Tambahkan Topping Renyah Favorit -->
+            <div class="studio__step">
+              <div class="studio__step-header">
+                <span class="studio__step-badge">Langkah 2</span>
+                <h4 class="studio__step-title">Tambahkan Topping Renyah Favorit</h4>
+              </div>
+              <div class="extra-topping-grid" id="extra-topping-grid">
+                <!-- Di-render oleh studio.js -->
+              </div>
+            </div>
+
+            <!-- Langkah 3: Pilih Ukuran Porsi & Masukkan Keranjang -->
+            <div class="studio__step">
+              <div class="studio__step-header">
+                <span class="studio__step-badge">Langkah 3</span>
+                <h4 class="studio__step-title">Pilih Porsi Kemasan</h4>
+              </div>
+              <div class="package-grid" id="package-grid" role="radiogroup" aria-label="Pilih porsi kemasan pisang">
+                <!-- Di-render oleh studio.js -->
+              </div>
+            </div>
+
+            <!-- Tombol Masukkan ke Keranjang -->
+            <div class="studio__action-wrap">
+              <button type="button" class="studio__add-btn" id="studio-add-btn">
+                <i class="bi bi-cart-plus-fill" aria-hidden="true"></i>
+                <span>Masukkan Racikan ke Keranjang</span>
+              </button>
+              <p class="studio__cart-hint">
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+                Gratis kombinasi saus &amp; topping
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+     SECTION F — INTERACTIVE 3D PRODUCT VIEWER
+     ================================================================ -->
+  <section class="experience" id="viewer-3d" aria-labelledby="exp-title">
+    <div class="experience__glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="experience__header reveal">
+        <h2 class="section-title" id="exp-title">Lihat Produk dalam 3D</h2>
+        <p class="section-subtitle">
+          Putar, zoom, dan amati bentuk serta tekstur Pisang Klik dari segala sudut.
+        </p>
+      </div>
+
+      <div class="experience__viewer-wrap reveal">
+        <div class="experience__viewer-box">
+
+          <!-- 3D Viewer Toolbar Overlay -->
+          <div class="viewer-toolbar" aria-label="Kontrol Model 3D">
+            <button class="viewer-toolbar-btn" id="btn-3d-reset" title="Reset Sudut Pandang"
+              aria-label="Reset sudut pandang 3D">
+              <i class="bi bi-arrow-counterclockwise"></i>
+              <span>Reset</span>
+            </button>
+            <button class="viewer-toolbar-btn active" id="btn-3d-rotate" title="Nyalakan/Matikan Putar Otomatis"
+              aria-label="Toggle putar otomatis">
+              <i class="bi bi-arrow-repeat"></i>
+              <span>Putar</span>
+            </button>
+            <button class="viewer-toolbar-btn" id="btn-3d-zoomin" title="Perbesar" aria-label="Zoom in">
+              <i class="bi bi-zoom-in"></i>
+            </button>
+            <button class="viewer-toolbar-btn" id="btn-3d-zoomout" title="Perkecil" aria-label="Zoom out">
+              <i class="bi bi-zoom-out"></i>
+            </button>
+            <button class="viewer-toolbar-btn" id="btn-3d-fullscreen" title="Layar Penuh"
+              aria-label="Layar penuh model 3D">
+              <i class="bi bi-arrows-fullscreen"></i>
+            </button>
+          </div>
+
+          <!--
+          GOOGLE MODEL VIEWER:
+          File target: assets/pisang-klik.glb
+          Jika file model 3D diletakkan di assets/pisang-klik.glb,
+          komponen ini otomatis aktif dan menampilkan model 3D interaktif seutuhnya.
+        -->
+          <model-viewer id="model3d" src="assets/pisang-klik.glb" alt="Model 3D Interaktif Pisang Klik Crispy"
+            camera-controls auto-rotate auto-rotate-delay="500" rotation-per-second="25deg" shadow-intensity="1.5"
+            shadow-softness="0.8" exposure="1.05" camera-orbit="0deg 75deg 105%" touch-action="pan-y" ar
+            ar-modes="webxr scene-viewer quick-look" style="width: 100%; height: 440px; display: none;"
+            aria-label="Model 3D interaktif Pisang Klik — geser untuk memutar">
+            <img slot="poster" src="assets/produk-cokelat.jpg" alt="Poster Pisang Klik"
+              style="width: 100%; height: 100%; object-fit: cover;" onerror="this.style.display='none'" />
+          </model-viewer>
+
+          <!-- Fallback Placeholder: Tampil apabila file .glb belum ditambahkan -->
+          <div class="viewer-fallback" id="viewer-fallback" role="region" aria-label="Placeholder Model 3D">
+            <div class="viewer-fallback__card">
+              <div class="viewer-fallback__img-wrap">
+                <img src="assets/produk-matcha.jpg" alt="Pisang Klik Matcha — Preview 3D" class="viewer-fallback__img"
+                  onerror="this.src='assets/logo.png'; this.style.padding='1.5rem';" />
+                <div class="viewer-fallback__badge">Preview model 3D</div>
+              </div>
+              <div class="viewer-fallback__text">
+                <h4>Komponen 3D Viewer Telah Aktif</h4>
+                <p>
+                  Website sudah terintegrasi penuh dengan Google <code>&lt;model-viewer&gt;</code>. Letakkan file model
+                  3D di direktori:
+                </p>
+                <div class="viewer-fallback__path">
+                  <code>assets/pisang-klik.glb</code>
+                </div>
+                <p class="viewer-fallback__sub">
+                  Model 3D akan otomatis terdeteksi tanpa perlu mengubah baris kode.
+                </p>
+                <button class="btn-check-glb" id="btn-check-glb">
+                  <i class="bi bi-arrow-clockwise"></i> Cek Ulang Ketersediaan File
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Petunjuk interaksi 3D -->
+        <div class="experience__hints" aria-label="Petunjuk interaksi 3D">
+          <span class="experience__hint">Drag untuk memutar 360&deg;</span>
+          <span class="experience__hint">Scroll atau pinch untuk zoom</span>
+          <span class="experience__hint">Reset untuk kembali ke sudut awal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+     SECTION G & H — KERANJANG & CHECKOUT (2 KOLOM RINGKAS)
+     ================================================================ -->
+  <section class="checkout" id="checkout" aria-labelledby="checkout-title">
+    <div class="container">
+      <div class="checkout__header reveal">
+        <h2 class="section-title" id="checkout-title">Lengkapi Data Checkout</h2>
+        <p class="section-subtitle">
+          Periksa ringkasan pesanan dan isi data pengiriman untuk mengirim format order langsung ke WhatsApp admin.
+        </p>
+      </div>
+
+      <div class="checkout-split reveal">
+
+        <!-- Kolom Kiri: Ringkasan Pesanan -->
+        <div class="cart-panel" role="region" aria-label="Ringkasan Pesanan">
+          <div class="cart-panel__header">
+            <h3 class="cart-panel__title">
+              <i class="bi bi-bag-check" aria-hidden="true"></i>
+              Ringkasan Pesanan
+            </h3>
+            <a href="#menu" class="cart-panel__add-more">
+              <i class="bi bi-plus-circle" aria-hidden="true"></i> Tambah Menu
+            </a>
+          </div>
+
+          <!-- Empty Cart State -->
+          <div id="cart-empty" role="status">
+            <i class="bi bi-bag-x" aria-hidden="true"></i>
+            <p>Keranjang kamu masih kosong.<br />Pilih menu atau racik pisang di Studio lebih dulu.</p>
+          </div>
+
+          <!-- Dynamic Cart Item Rows -->
+          <div id="cart-list" aria-live="polite" aria-label="Item dalam keranjang belanja"></div>
+
+          <!-- Cart Summary & Subtotal -->
+          <div id="cart-summary">
+            <hr class="cart-divider" />
+            <div class="cart-total-row">
+              <span class="cart-total-row__label">Subtotal Produk</span>
+              <span class="cart-total-row__val" id="cart-total" aria-live="polite">Rp 0</span>
+            </div>
+            <div class="cart-grand">
+              <span class="cart-grand__label">Total</span>
+              <span class="cart-grand__val" id="cart-total-display">Rp 0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Form Pengiriman & Pembayaran (Grid Rapat) -->
+        <div class="checkout__card">
+          <!-- Baris 1: Nama Pemesan & No. WhatsApp -->
+          <div class="checkout-row-2">
+            <div class="form-group">
+              <label class="form-label" for="cust-name">
+                <i class="bi bi-person-fill" aria-hidden="true"></i>
+                Nama Pemesan <span class="req">*</span>
+              </label>
+              <input type="text" id="cust-name" class="form-input" placeholder="Contoh: Budi Santoso" autocomplete="name"
+                aria-required="true" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cust-wa">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                No. WhatsApp <span class="req">*</span>
+              </label>
+              <input type="tel" id="cust-wa" class="form-input" placeholder="Contoh: 08123456789" autocomplete="tel"
+                aria-required="true" />
+            </div>
+          </div>
+
+          <!-- Baris 2: Metode Pengambilan & Metode Pembayaran -->
+          <div class="checkout-row-2 checkout-row-methods">
+            <div class="form-group">
+              <label class="form-label" id="pickup-label">
+                <i class="bi bi-box-seam" aria-hidden="true"></i>
+                Pengambilan <span class="req">*</span>
+              </label>
+              <div class="method-grid method-grid--compact" role="radiogroup" aria-labelledby="pickup-label">
+                <div class="method-opt">
+                  <input type="radio" name="pickup-method" id="method-pickup" value="pickup" checked />
+                  <label class="method-opt__label" for="method-pickup">
+                    <span class="opt-icon" aria-hidden="true"><i class="bi bi-shop"></i></span>
+                    <span class="opt-text">
+                      <span class="opt-title">Pickup</span>
+                      <span class="opt-sub">Ambil sendiri, tanpa ongkir</span>
+                    </span>
+                    <span class="opt-radio" aria-hidden="true"></span>
+                  </label>
+                </div>
+                <div class="method-opt">
+                  <input type="radio" name="pickup-method" id="method-delivery" value="delivery" />
+                  <label class="method-opt__label" for="method-delivery">
+                    <span class="opt-icon" aria-hidden="true"><i class="bi bi-truck"></i></span>
+                    <span class="opt-text">
+                      <span class="opt-title">Delivery Indralaya</span>
+                      <span class="opt-sub">Diantar, ongkir via admin</span>
+                    </span>
+                    <span class="opt-radio" aria-hidden="true"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" id="payment-label">
+                <i class="bi bi-wallet2" aria-hidden="true"></i>
+                Pembayaran <span class="req">*</span>
+              </label>
+              <div class="payment-grid payment-grid--compact" role="radiogroup" aria-labelledby="payment-label">
+                <div class="payment-opt">
+                  <input type="radio" name="payment-method" id="pay-qris" value="QRIS (E-Wallet &amp; Semua Bank)" checked />
+                  <label class="payment-opt__label" for="pay-qris">
+                    <span class="opt-icon" aria-hidden="true"><i class="bi bi-qr-code-scan"></i></span>
+                    <span class="opt-text">
+                      <span class="opt-title">QRIS</span>
+                      <span class="opt-sub">E-wallet &amp; semua bank</span>
+                    </span>
+                    <span class="opt-radio" aria-hidden="true"></span>
+                  </label>
+                </div>
+                <div class="payment-opt">
+                  <input type="radio" name="payment-method" id="pay-cod" value="COD (Tunai / Transfer saat terima)" />
+                  <label class="payment-opt__label" for="pay-cod">
+                    <span class="opt-icon" aria-hidden="true"><i class="bi bi-cash-stack"></i></span>
+                    <span class="opt-text">
+                      <span class="opt-title">COD</span>
+                      <span class="opt-sub">Bayar saat pesanan diterima</span>
+                    </span>
+                    <span class="opt-radio" aria-hidden="true"></span>
+                  </label>
+                </div>
+                <div class="payment-opt">
+                  <input type="radio" name="payment-method" id="pay-seabank" value="SeaBank" />
+                  <label class="payment-opt__label" for="pay-seabank">
+                    <span class="opt-icon" aria-hidden="true"><i class="bi bi-bank"></i></span>
+                    <span class="opt-text">
+                      <span class="opt-title">SeaBank</span>
+                      <span class="opt-sub">Transfer ke rekening admin</span>
+                    </span>
+                    <span class="opt-radio" aria-hidden="true"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Baris 3: Alamat / Patokan Antar (Tampil jika Delivery) & Catatan -->
+          <div class="form-group" id="address-group">
+            <div class="checkout-row-2">
+              <div>
+                <label class="form-label" for="indralaya-zone">
+                  <i class="bi bi-pin-map-fill" aria-hidden="true"></i>
+                  Area Indralaya <span class="req">*</span>
+                </label>
+                <select id="indralaya-zone" class="form-select">
+                  <option value="Indralaya — Area Kampus UNSRI">Area Kampus UNSRI</option>
+                  <option value="Indralaya — Kost / Asrama Sekitar Kampus">Kost / Asrama Sekitar Kampus</option>
+                  <option value="Indralaya — Jalan Lintas / Dalam Kota Indralaya">Jalan Lintas / Dalam Kota</option>
+                </select>
+              </div>
+              <div>
+                <label class="form-label" for="cust-address">
+                  <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+                  Alamat / Patokan Antar <span class="req">*</span>
+                </label>
+                <input type="text" id="cust-address" class="form-input"
+                  placeholder="Contoh: Kost Putri Melati Blok B No. 4" aria-required="true" />
+              </div>
+            </div>
+            <div id="ongkir-note">
+              <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+              <span>Ongkir area Indralaya dikonfirmasi admin via WhatsApp sesuai titik antar.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="cust-note">
+              <i class="bi bi-chat-left-dots" aria-hidden="true"></i>
+              Catatan Singkat <span class="form-optional">(opsional)</span>
+            </label>
+            <input type="text" id="cust-note" class="form-input"
+              placeholder="Contoh: Saus topping dipisah, jangan terlalu manis" />
+          </div>
+
+          <!-- Baris 4: Checkout WhatsApp Button -->
+          <button id="btn-checkout" class="btn-wa" disabled aria-label="Kirim pesanan via WhatsApp">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            <span>Checkout via WhatsApp</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+     SECTION I — FAQ (2 KOLOM ASIMETRIS)
+     ================================================================ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="faq__layout">
+
+        <!-- Kolom Kiri: Sticky Intro -->
+        <div class="faq__intro reveal-left">
+          <span class="faq__badge">FAQ</span>
+          <h2 class="faq__title" id="faq-title">
+            PERTANYAAN<br />
+            <span>UMUM.</span>
+          </h2>
+          <p class="faq__desc">
+            Temukan jawaban seputar pemesanan, pengantaran area Indralaya, dan racikan Pisang Klik.
+          </p>
+          <a href="https://wa.me/6285709479848" target="_blank" rel="noopener noreferrer" class="faq__cta">
+            <i class="bi bi-chat-dots" aria-hidden="true"></i>
+            <span>Tanya Admin</span>
+          </a>
+        </div>
+
+        <!-- Kolom Kanan: Interactive Accordion -->
+        <div class="faq__right">
+          <div class="faq__list" id="faq-list">
+
+        <details class="faq-item" data-faq-cat="rasa">
+          <summary class="faq-btn">
+            <span class="faq-q">Apa itu Pisang Klik?</span>
+            <span class="faq-icon"><i class="bi bi-plus"></i></span>
+          </summary>
+          <div class="faq-body-inner">
+            <p class="faq-a">
+              <strong>Pisang Klik</strong> adalah camilan pisang crispy renyah berbalut topping pilihan
+              <strong>Chocolate</strong>, <strong>Strawberry</strong>, dan <strong>Matcha</strong>. Kamu bisa
+              meracik topping di Studio Racik, mengecek tampilan 3D, lalu checkout langsung via WhatsApp.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" data-faq-cat="order-pay">
+          <summary class="faq-btn">
+            <span class="faq-q">Bagaimana cara memesan Pisang Klik?</span>
+            <span class="faq-icon"><i class="bi bi-plus"></i></span>
+          </summary>
+          <div class="faq-body-inner">
+            <p class="faq-a">
+              Pilih menu atau racik kreasi kamu di <strong>Studio Racik</strong>, masukkan ke
+              <strong>Keranjang</strong>, lengkapi data checkout (nama, nomor WhatsApp, metode pengambilan, dan
+              metode pembayaran), lalu klik <strong>Checkout via WhatsApp</strong> untuk mengirim format pesanan ke
+              admin.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" data-faq-cat="order-pay">
+          <summary class="faq-btn">
+            <span class="faq-q">Apa saja metode pembayaran yang tersedia?</span>
+            <span class="faq-icon"><i class="bi bi-plus"></i></span>
+          </summary>
+          <div class="faq-body-inner">
+            <p class="faq-a">
+              Tersedia tiga pilihan metode pembayaran di form checkout:<br />
+              <strong>QRIS:</strong> Bisa dibayar lewat berbagai e-wallet maupun mobile banking/bank.<br />
+              <strong>COD:</strong> Bayar tunai atau transfer saat pesanan diterima.<br />
+              <strong>SeaBank:</strong> Transfer langsung ke rekening SeaBank yang diinformasikan admin.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" data-faq-cat="indralaya">
+          <summary class="faq-btn">
+            <span class="faq-q">Apakah tersedia Pickup dan Delivery area Indralaya?</span>
+            <span class="faq-icon"><i class="bi bi-plus"></i></span>
+          </summary>
+          <div class="faq-body-inner">
+            <p class="faq-a">
+              Ya. Kamu bisa memilih <strong>Pickup (Ambil Sendiri)</strong> tanpa ongkir atau
+              <strong>Delivery (Diantar)</strong> untuk area <strong>Indralaya</strong> (seperti sekitar Kampus
+              UNSRI, kost/asrama sekitar kampus, maupun dalam kota Indralaya). Detail ongkir dikonfirmasi admin via
+              WhatsApp.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" data-faq-cat="indralaya">
+          <summary class="faq-btn">
+            <span class="faq-q">Bagaimana cara mengisi alamat pengiriman di Indralaya?</span>
+            <span class="faq-icon"><i class="bi bi-plus"></i></span>
+          </summary>
+          <div class="faq-body-inner">
+            <p class="faq-a">
+              Saat memilih <strong>Delivery (Diantar)</strong> pada bagian checkout, kolom alamat Indralaya akan
+              muncul. Pilih zona area Indralaya lalu tulis patokan/detail alamat (nama jalan, nomor rumah, atau
+              nama kost/asrama) agar pengantaran tepat sasaran.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item" data-faq-cat="rasa">
+          <summary class="faq-btn">
+            <span class="faq-q">Apa saja varian saus, topping, dan fitur Studio Racik / 3D Viewer?</span>
+            <span class="faq-icon"><i class="bi bi-plus"></i></span>
+          </summary>
+          <div class="faq-body-inner">
+            <p class="faq-a">
+              Varian utama meliputi <strong>Chocolate</strong>, <strong>Strawberry</strong>, dan
+              <strong>Matcha</strong>.
+              Di <strong>Studio Racik</strong> kamu bisa mengombinasikan saus dan topping renyah serta menguji
+              cicip profil rasa, sementara di <strong>3D Viewer</strong> kamu bisa memutar dan memperbesar model 3D
+              produk.
+            </p>
+          </div>
+        </details>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+     SECTION J — FOOTER (MALLARD GREEN 3 KOLOM RINGKAS)
+     ================================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__row">
+        <a href="#beranda" class="site-footer__brand" aria-label="Pisang Klik">
+          <img src="assets/logo.png" alt="Logo Pisang Klik" onerror="this.style.display='none'" />
+          <span class="site-footer__name">Pisang Klik</span>
+          <span class="site-footer__desc">Pisang crispy goreng dadakan, antar area Indralaya.</span>
+        </a>
+
+        <nav class="site-footer__nav" aria-label="Navigasi footer">
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#menu">Menu</a>
+          <a href="#studio">Studio</a>
+          <a href="#viewer-3d">3D</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="site-footer__social">
+          <a href="https://www.instagram.com/pisangklik" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram Resmi Pisang Klik"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://wa.me/6285709479848" target="_blank" rel="noopener noreferrer"
+            aria-label="WhatsApp Order dan Pertanyaan"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Pisang Klik</span>
+        <span>Pesanan diproses setelah verifikasi admin via WhatsApp. Pickup dan delivery area Indralaya.</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ================================================================
+     CHATBOT WIDGET — KLIKO ASSISTANT
+     ================================================================ -->
+  <div id="kliko-chatbot-root"></div>
+
+  <!-- ================================================================
+     SCRIPTS & DATA BINDING
+     ================================================================ -->
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/studio.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/chatbot.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const origRender = window.renderCart;
+      window.renderCart = function () {
+        if (origRender) origRender.call(this);
+        const src = document.getElementById("cart-total");
+        const dst = document.getElementById("cart-total-display");
+        if (src && dst) dst.textContent = src.textContent;
+      };
+
+      const faqItems = document.querySelectorAll("#faq-list .faq-item");
+      const faqTabs = document.querySelectorAll(".faq-tab");
+
+      faqItems.forEach((item) => {
+        item.addEventListener("toggle", () => {
+          if (item.open) {
+            faqItems.forEach((other) => {
+              if (other !== item) other.removeAttribute("open");
+            });
+          }
+        });
+      });
+
+      faqTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const filter = tab.getAttribute("data-faq-filter") || "all";
+          faqTabs.forEach((t) => t.classList.toggle("is-active", t === tab));
+          faqItems.forEach((item) => {
+            const cat = item.getAttribute("data-faq-cat");
+            item.style.display = filter === "all" || cat === filter ? "" : "none";
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+
+</html>
