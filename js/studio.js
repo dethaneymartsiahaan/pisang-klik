@@ -216,7 +216,7 @@ const Studio = {
           <div class="sauce-option__top">
             <span class="sauce-option__swatch" style="background:${s.color};"></span>
             <span class="sauce-option__name">${s.name}</span>
-            <span class="sauce-option__status">${isActive ? "✓ Aktif" : "+ Pilih"}</span>
+            <span class="sauce-option__status">${isActive ? '<i class="bi bi-check-lg" aria-hidden="true"></i> Aktif' : '<i class="bi bi-plus-lg" aria-hidden="true"></i> Pilih'}</span>
           </div>
           <p class="sauce-option__desc">${s.desc}</p>
         </button>
@@ -525,7 +525,7 @@ const Studio = {
     if (pkg) {
       btn.innerHTML = `
         <i class="bi bi-cart-plus-fill"></i>
-        <span>Tambah ${sauceLabel} (${pkg.label}) &bull; ${formatRupiah(pkg.price)}</span>
+        <span>Tambah ${sauceLabel} (${pkg.label}) — ${formatRupiah(pkg.price)}</span>
       `;
     }
   },

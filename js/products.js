@@ -70,9 +70,6 @@ function renderProductCards() {
         </div>
 
         <div class="product-card__body">
-          <span class="product-card__tag" style="${product.tagStyle}">
-            <i class="bi bi-droplet-fill" aria-hidden="true"></i> ${product.flavorTag}
-          </span>
 
           <h3 class="product-card__name">${product.name}</h3>
           <p class="product-card__desc">${product.description}</p>
@@ -95,9 +92,7 @@ function renderProductCards() {
                     <span class="price-tier__qty">
                       <i class="bi bi-box-seam" aria-hidden="true"></i> ${size.label}
                     </span>
-                    <span class="price-tier__check" aria-hidden="true">
-                      <i class="bi bi-check"></i>
-                    </span>
+                    ${size.pkgId === 'large' ? '<span class="price-tier__hemat">Hemat</span>' : ''}
                   </div>
                   <span class="price-tier__price">${formatRupiah(size.price)}</span>
                 </button>
@@ -108,10 +103,10 @@ function renderProductCards() {
           <!-- Tombol Langsung Tambah ke Keranjang -->
           <button
             type="button"
-            class="btn-add-cart"
+            class="product-card__add-btn btn-add-cart"
             onclick="addMenuProductToCart(this, '${product.cartToppingId}', '${product.name}')"
           >
-            <i class="bi bi-cart-plus-fill" aria-hidden="true"></i>
+            <i class="bi bi-bag-plus" aria-hidden="true"></i>
             <span class="btn-add-cart__text">Tambah ke Keranjang (${defaultSize.label})</span>
           </button>
         </div>
@@ -156,6 +151,22 @@ function addMenuProductToCart(btn, toppingId, productName) {
   if (typeof showToast === 'function') {
     showToast(`${productName} (${labelInfo}) ditambahkan ke keranjang!`);
   }
+
+  // Umpan balik interaktif 1.2 detik
+  const icon = btn.querySelector('i');
+  const textEl = btn.querySelector('.btn-add-cart__text');
+  const prevText = textEl ? textEl.textContent : `Tambah ke Keranjang (${labelInfo})`;
+
+  btn.classList.add('is-added');
+  if (icon) icon.className = 'bi bi-check2';
+  if (textEl) textEl.textContent = 'Ditambahkan';
+
+  clearTimeout(btn._addedTimer);
+  btn._addedTimer = setTimeout(() => {
+    btn.classList.remove('is-added');
+    if (icon) icon.className = 'bi bi-bag-plus';
+    if (textEl) textEl.textContent = prevText;
+  }, 1200);
 }
 
 document.addEventListener('DOMContentLoaded', renderProductCards);

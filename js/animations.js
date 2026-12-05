@@ -50,6 +50,12 @@ function initLenis() {
   }
 }
 
+// Offset scroll mengikuti scroll-margin-top pada target (judul section mendarat tepat di bawah navbar)
+function getAnchorOffset(el) {
+  const margin = el ? parseFloat(getComputedStyle(el).scrollMarginTop) : 0;
+  return -(isNaN(margin) ? 0 : margin);
+}
+
 // Smooth scroll handler for anchor links
 function initAnchorScrolling() {
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
@@ -60,7 +66,7 @@ function initAnchorScrolling() {
         if (targetEl) {
           e.preventDefault();
           if (lenis) {
-            lenis.scrollTo(targetEl, { offset: -68, duration: 1.1 });
+            lenis.scrollTo(targetEl, { offset: getAnchorOffset(targetEl), duration: 1.1 });
           } else {
             targetEl.scrollIntoView({ behavior: "smooth" });
           }
@@ -71,12 +77,16 @@ function initAnchorScrolling() {
 }
 
 // Global scroll-to helper for buttons
-window.scrollToSection = function (targetSelector, offset = -68) {
+window.scrollToSection = function (targetSelector, offset) {
+  const el = document.querySelector(targetSelector);
+  if (!el) return;
   if (lenis) {
-    lenis.scrollTo(targetSelector, { offset, duration: 1.1 });
+    lenis.scrollTo(el, {
+      offset: typeof offset === "number" ? offset : getAnchorOffset(el),
+      duration: 1.1,
+    });
   } else {
-    const el = document.querySelector(targetSelector);
-    el?.scrollIntoView({ behavior: "smooth" });
+    el.scrollIntoView({ behavior: "smooth" });
   }
 };
 
@@ -135,26 +145,6 @@ function animateCards() {
       duration: 0.55,
       stagger: 0.1,
       ease: "power3.out",
-    });
-
-    // Smooth hover motion (GPU accelerated)
-    productCards.forEach((card) => {
-      card.addEventListener("mouseenter", () => {
-        gsap.to(card, {
-          y: -6,
-          duration: 0.25,
-          ease: "power2.out",
-          boxShadow: "0 18px 40px rgba(45, 24, 16, 0.14)",
-        });
-      });
-      card.addEventListener("mouseleave", () => {
-        gsap.to(card, {
-          y: 0,
-          duration: 0.25,
-          ease: "power2.out",
-          boxShadow: "0 2px 8px rgba(45, 24, 16, 0.06)",
-        });
-      });
     });
   }
 
@@ -432,14 +422,12 @@ function initHeroCarousel() {
     idx = (idx + 1) % images.length;
     gsap.to(heroImg, {
       opacity: 0,
-      scale: 0.97,
       duration: 0.25,
       ease: "power2.in",
       onComplete: () => {
         heroImg.src = images[idx];
         gsap.to(heroImg, {
           opacity: 1,
-          scale: 1,
           duration: 0.35,
           ease: "power2.out",
         });

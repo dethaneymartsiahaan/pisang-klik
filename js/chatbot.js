@@ -359,7 +359,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <img src="assets/KlikoLambaiTangan.png" alt="Kliko" class="kliko-header-avatar" onerror="this.src='assets/kliko.png'" />
           <div>
             <div id="kliko-header-title">Kliko Assistant</div>
-            <div id="kliko-header-sub"><span class="kliko-online-dot"></span> Online &bull; Pisang Klik</div>
+            <div id="kliko-header-sub"><span class="kliko-online-dot"></span> Online — Pisang Klik</div>
           </div>
         </div>
         <div class="kliko-header-actions">
